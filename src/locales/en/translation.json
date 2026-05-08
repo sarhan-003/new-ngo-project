@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "events": "Events",
+    "gallery": "Gallery",
+    "blog": "Blog",
+    "contact": "Contact",
+    "donate": "Donate Now",
+    "volunteer": "Volunteer"
+  },
+  "hero": {
+    "title": "Empowering Communities for a Better Tomorrow",
+    "subtitle": "Join us in our mission to create lasting change through education, health, and sustainable development.",
+    "cta_donate": "Support Our Cause",
+    "cta_volunteer": "Become a Volunteer"
+  },
+  "stats": {
+    "volunteers": "Active Volunteers",
+    "impact": "Lives Impacted",
+    "donations": "Funds Raised",
+    "projects": "Success Stories"
+  }
+}
